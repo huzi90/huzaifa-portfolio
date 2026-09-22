@@ -1,0 +1,33 @@
+<section class="expertise-section" #expertiseSection id="expertise" aria-labelledby="expertise-title">
+  <div class="expertise-intro" data-expertise-intro>
+    <p class="expertise-label"><span aria-hidden="true">05</span> Shopify expertise</p>
+    <h2 id="expertise-title" class="expertise-title">Commerce<br /><em>with intent.</em></h2>
+    <div class="expertise-context">
+      <p>Shopify is where I have spent the most time listening, building and learning what makes a digital storefront feel like a brand.</p>
+      <span class="expertise-mark" data-expertise-mark aria-hidden="true">✳</span>
+    </div>
+  </div>
+
+  <div class="expertise-body">
+    <div class="expertise-lead">
+      <span class="expertise-lead-number">02+</span>
+      <span>years building<br />commerce systems</span>
+    </div>
+
+    <ol class="expertise-list">
+      <li class="expertise-columns" aria-hidden="true">
+        <span>Capability</span>
+        <span>What I bring</span>
+        <span>Delivery focus</span>
+      </li>
+      @for (point of expertise; track point.number) {
+        <li class="expertise-row" data-expertise-row>
+          <span class="expertise-row-number">{{ point.number }}</span>
+          <h3>{{ point.title }}</h3>
+          <p>{{ point.description }}</p>
+          <span class="expertise-tools">{{ point.tools }}</span>
+        </li>
+      }
+    </ol>
+  </div>
+</section>

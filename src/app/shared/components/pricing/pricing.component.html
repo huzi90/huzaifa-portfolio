@@ -1,0 +1,31 @@
+<section class="pricing-section" #pricingSection id="pricing" aria-labelledby="pricing-title">
+  <header class="pricing-intro" data-pricing-reveal>
+    <p class="pricing-label"><span aria-hidden="true">06</span> Ways to work together</p>
+    <h2 id="pricing-title" class="pricing-title">Clear scope.<br /><em>Good work.</em></h2>
+    <p class="pricing-summary">Every project is shaped around its real needs. These starting points make the first conversation easier, without forcing good work into a box.</p>
+  </header>
+
+  <div class="pricing-list" data-pricing-reveal>
+    <div class="pricing-columns" aria-hidden="true">
+      <span>Engagement</span>
+      <span>Starting point</span>
+      <span>What it includes</span>
+    </div>
+    @for (option of options; track option.number) {
+      <article class="pricing-row">
+        <span class="pricing-number">{{ option.number }}</span>
+        <h3>{{ option.name }}</h3>
+        <p class="pricing-description">{{ option.description }}</p>
+        <div class="pricing-scope">
+          <strong>{{ option.price }}</strong>
+          <span>{{ option.scope }}</span>
+        </div>
+      </article>
+    }
+  </div>
+
+  <div class="pricing-footer" data-pricing-reveal>
+    <p>Final pricing follows a short scope conversation.</p>
+    <a href="mailto:huzaifamurtaza43@gmail.com">Discuss a project <span aria-hidden="true">↗</span></a>
+  </div>
+</section>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>MH monogram</title>
+  <rect width="64" height="64" fill="#101010"/>
+  <circle cx="32" cy="32" r="25" fill="none" stroke="#e9e6df" stroke-width="2"/>
+  <path d="M18 43V21h4l10 13 10-13h4v22h-5V29l-9 12h-1l-9-12v14z" fill="#b9d879"/>
+</svg>

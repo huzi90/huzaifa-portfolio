@@ -1,0 +1,30 @@
+<section class="skills-section" #skillsSection id="skills" aria-labelledby="skills-title">
+  <div class="skills-stage">
+    <div class="skills-heading">
+      <p class="skills-label"><span aria-hidden="true">03</span> Technical stack</p>
+      <h2 id="skills-title" class="skills-title">What I<br />Work<br />With</h2>
+      <p class="skills-positioning">Shopify-led commerce experience, expanding into full-stack product development.</p>
+    </div>
+
+    <div class="skills-groups" aria-label="Skills and technologies">
+      @for (group of skillGroups; track group.label) {
+        <section class="skill-group" data-skill-group>
+          <div class="skill-group-meta">
+            <span class="skill-group-label">{{ group.label }}</span>
+            <span class="skill-group-description">{{ group.description }}</span>
+          </div>
+          <ul class="skill-list">
+            @for (skill of group.skills; track skill) {
+              <li class="skill-item">{{ skill }}</li>
+            }
+          </ul>
+        </section>
+      }
+    </div>
+
+    <div class="skills-footer">
+      <span class="skills-mark" data-skills-mark aria-hidden="true">✳</span>
+      <p class="skills-note">From storefronts to full-stack systems <span aria-hidden="true">↗</span></p>
+    </div>
+  </div>
+</section>

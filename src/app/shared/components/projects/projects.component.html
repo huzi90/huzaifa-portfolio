@@ -1,0 +1,45 @@
+<section class="projects-section" #projectsSection id="projects" aria-labelledby="projects-title">
+  <header class="projects-intro">
+    <p class="projects-label"><span aria-hidden="true">04</span> Selected work</p>
+    <h2 id="projects-title" class="projects-title">Built for<br /><em>real</em> people.</h2>
+    <p class="projects-summary">Commerce experiences with enough character to be remembered, and enough structure to perform.</p>
+  </header>
+
+  <div class="projects-list">
+    @for (project of projects; track project.number) {
+      <article class="project-entry" data-project-entry [class.project-entry--future]="project.isFuture">
+        <div class="project-meta" data-project-copy>
+          <span class="project-number" data-project-number>{{ project.number }}</span>
+          <p class="project-eyebrow">{{ project.eyebrow }}</p>
+          <h3 class="project-title">{{ project.title }}</h3>
+          <p class="project-description">{{ project.description }}</p>
+          <dl class="project-proof">
+            <div><dt>Role</dt><dd>{{ project.role }}</dd></div>
+            <div><dt>Outcome</dt><dd>{{ project.outcome }}</dd></div>
+          </dl>
+          <ul class="project-technologies" aria-label="Technologies used">
+            @for (technology of project.technologies; track technology) {
+              <li>{{ technology }}</li>
+            }
+          </ul>
+        </div>
+
+        <div class="project-visual" [style.--project-accent]="project.accent">
+          <div class="project-image-window">
+            <img data-project-image [src]="project.image" [alt]="project.imageAlt" loading="lazy" />
+            @if (project.isFuture) {
+              <span class="future-overlay">In progress</span>
+            }
+          </div>
+          @if (project.url) {
+            <a class="project-link" data-project-link [href]="project.url" target="_blank" rel="noopener noreferrer" [attr.aria-label]="'View ' + project.title + ' project'">
+              <span>View project</span><span aria-hidden="true">↗</span>
+            </a>
+          } @else {
+            <span class="project-link project-link--disabled" data-project-link><span>Coming next</span><span aria-hidden="true">↗</span></span>
+          }
+        </div>
+      </article>
+    }
+  </div>
+</section>
