@@ -59,16 +59,16 @@ export class ProjectsComponent implements AfterViewInit, OnDestroy {
     },
     {
       number: '04',
-      title: 'Next / MEAN',
-      eyebrow: 'Reserved space / Angular + MEAN stack',
-      description: 'The next chapter is already in motion: focused Angular applications, thoughtful APIs and full-stack products that move beyond the storefront.',
-      role: 'Angular / MEAN application development',
-      outcome: 'Reserved for the next full-stack product shipped from idea to working experience.',
-      technologies: ['Angular', 'Node.js', 'Express', 'MongoDB'],
-      image: '/assets/images/bg image.png',
-      imageAlt: 'Muhammad Huzaifa, reserved visual for future Angular and MEAN projects',
-      accent: '#b9d879',
-      isFuture: true
+      title: 'E-Commerence',
+      eyebrow: 'Full-stack e-commerce / Angular MEAN stack',
+      description: 'A complete e-commerce experience with a dynamic storefront and full-stack architecture, moving the portfolio beyond themes into deployed product development.',
+      role: 'Angular and MEAN stack development',
+      outcome: 'A live, end-to-end commerce application built and deployed for real browsing and shopping.',
+      technologies: ['Angular', 'TypeScript', 'Node.js', 'Express', 'MongoDB'],
+      image: '/e-commerence-project.png',
+      imageAlt: 'E-Commerence collection storefront screenshot',
+      url: 'https://e-commerence-psi.vercel.app/home',
+      accent: '#b9d879'
     }
   ];
 
